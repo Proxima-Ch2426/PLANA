@@ -1,7 +1,7 @@
 # P.L.A.N.A. (Proxi's Launchers And Aircraft)
 A KSP part mod for various launch vehicles, whether it be conceptual, retired, active, or in development.
 
-### ⚠️ ***Author of this mod is no longer producing new updates! Mod maintenance will be ending mid 2027!*** ⚠️ <br><br>
+### ⚠️ ***Mod maintenance/updates will be handed over sometime in the future*** ⚠️ <br><br>
 
 <img src="https://i.imgur.com/JX8iawz.png" width="700" >
 
