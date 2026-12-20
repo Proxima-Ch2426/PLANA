@@ -29,8 +29,3 @@ A KSP part mod for various launch vehicles, whether it be conceptual, retired, a
 
 # Mod progress:
 Check the [roadmap](https://github.com/Proxima-Ch2426/ProximaLaunchers/wiki/Roadmap) if you want to see what future updates might be. I will no longer be taking suggestions!
-- X-34 A and B
-- X-38
-- MAKS
-- Space Rider
-- Arc Inversion
