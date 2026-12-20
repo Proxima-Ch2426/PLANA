@@ -3,7 +3,7 @@ A KSP part mod for various launch vehicles, whether it be conceptual, retired, a
 
 ### ⚠️ ***Mod maintenance/updates will be handed over sometime in the future*** ⚠️ <br><br>
 
-<img src="https://i.imgur.com/JX8iawz.png" width="700" >
+<img src="https://i.imgur.com/NTJBAa4.jpeg" width="700" >
 
 # Mods that are...
 ### ...required:
@@ -29,12 +29,6 @@ A KSP part mod for various launch vehicles, whether it be conceptual, retired, a
 
 # Mod progress:
 Check the [roadmap](https://github.com/Proxima-Ch2426/ProximaLaunchers/wiki/Roadmap) if you want to see what future updates might be. I will no longer be taking suggestions!
-
-## (Possible) Future additions:
-***(Does not include those listed in the roadmap)***
-- Kistler 1
-- Nyx space capsule
-- HOTOL
 - X-34 A and B
 - X-38
 - MAKS
